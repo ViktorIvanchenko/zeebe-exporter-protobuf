@@ -1081,7 +1081,7 @@ public final class RecordTransformer {
 
     var builder = Schema.MessageBatchRecord.newBuilder();
 
-    value.getMessageKeys().forEach(builder::addMessageKeys);
+    //    value.getMessageKeys().forEach(builder::addMessageKeys);
     return builder.setMetadata(toMetadata(record)).build();
   }
 
